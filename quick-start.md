@@ -77,7 +77,7 @@ Shortcuts are in the **Start menu** under **APEX DX+** and **APEX LM**. To add o
 ## Step 4: Build Streaming or Post-Test Pipelines
 
 - **Real-Time Pipelines (`DX+ Online Analysis`)**: Connect live `DX+ Receive`, PLC/OPC-UA bridges, and `Simulator` inputs to DSP processors, triggers, solution fits, and database/stream sinks in a `.dpd` node graph, then click **Submit Design** ([Online Analysis Guide](DX+OnlineAnalysis/README.md)).
-- **Post-Test & Batch Analysis (`DX+ Offline Analysis`)**: Attach recorded `.dxdb`, `.h5`, `.rwx`, or `.datx` sources via `Stream Select`, resolve matched test records, and execute interactive or headless CLI batch pipelines ([Offline Analysis Guide](DX+OfflineAnalysis/README.md) · [`DX+OfflineQueryCli`](DX+OfflineAnalysis/offline-query-cli.md)).
+- **Post-Test & Batch Analysis (`DX+ Offline Analysis`)**: Attach recorded `.dxdb` or PostgreSQL databases via **Streams**, resolve matched test records, and run post-test processing ([Offline Analysis Guide](DX+OfflineAnalysis/README.md)).
 
 ---
 

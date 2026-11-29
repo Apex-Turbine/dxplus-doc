@@ -18,7 +18,7 @@
 | **`.rwx`** | APEX DSAPI raw block-compressed waveform binary | Yes | Yes | DX+ DAQ (replay), Online/Offline Analysis, Data Viewer, DB Manager |
 | **`.pkx`** | APEX DSAPI legacy peak binary container | Yes | — | DX+ Data Viewer (via DSAPI reader) |
 | **`.dxt`** | DX+ DAQ Tabular Setup file (JSON, `"mode": "table"`) | Yes | Yes | DX+ DAQ |
-| **`.dpd`** *(or `.json`)* | DX+ Analysis Graphic Design graph project (JSON) | Yes | Yes | DX+ Online Analysis, DX+ Offline Analysis, `DX+OfflineQueryCli` |
+| **`.dpd`** *(or `.json`)* | DX+ Analysis Graphic Design graph project (JSON) | Yes | Yes | DX+ Online Analysis, DX+ Offline Analysis |
 | **`.csv`** | Strict Columnar Time-Series CSV export / Freq Limits | Yes (Limits) | Yes (Export) | DX+ DB Manager (Export), DX+ DAQ / Analysis (Freq Limits) |
 
 ---
@@ -74,5 +74,5 @@ When high-throughput DAQ setups enable file splitting (**Time**, **Size**, or **
 ## 3. Configuration & Export Formats (`.dxt`, `.dpd`, `.csv`)
 
 - **`.dxt` (DAQ Tabular Setup)**: JSON setup file (`"mode": "table"`) created and opened exclusively by [DX+ DAQ](../DX+DAQ/README.md). Auto-named `DXP<YYYYMMDD>.dxt` when unsaved. Cannot be opened in DX+ Online/Offline Analysis, and `.dpd` graphs cannot be loaded into DX+ DAQ.
-- **`.dpd` / `.json` (Analysis Design Graph)**: Complete Phoenix node-graph topology (`sources`, `connections`, `settings`, `units`, limits) saved and loaded by [DX+ Online Analysis](../DX+OnlineAnalysis/README.md), [DX+ Offline Analysis](../DX+OfflineAnalysis/README.md), and the headless [`DX+OfflineQueryCli`](../DX+OfflineAnalysis/offline-query-cli.md) runner.
+- **`.dpd` / `.json` (Analysis Design Graph)**: Complete Phoenix node-graph topology (`sources`, `connections`, `settings`, `units`, limits) saved and loaded by [DX+ Online Analysis](../DX+OnlineAnalysis/README.md) and [DX+ Offline Analysis](../DX+OfflineAnalysis/README.md).
 - **Strict Columnar CSV (`.csv`)**: Exported by [DX+ DB Manager](../Tools/DB%20Manager/README.md#4-exporting-to-strict-columnar-csv) with selectable primary time columns (`timestamp_irig` default, `timestamp_utc`, or `timestamp_ns`), multi-rate sample-and-hold synchronization or binned downsampled statistics (`Average`, `Min`, `Max`, `Peak-to-Peak`, `RMS`), and `"Source.Stream"` headers. Also used by [DX+ DAQ Freq Limits](../DX+DAQ/general/ribbon.md#freq-limits) CSV limit tables.
