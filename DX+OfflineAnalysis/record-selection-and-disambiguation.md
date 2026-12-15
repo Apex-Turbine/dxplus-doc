@@ -15,7 +15,7 @@ When you click **Process** in **DX+ Offline Analysis**, DX+ guides you through s
 Clicking **Process** opens the offline record/event picker:
 
 1. **Choose or Add Database Connections**:
-    - Pick a configured SQLite (`.dxdb` / `.dxdb.index`) or PostgreSQL connection (your most recently used connection is remembered across sessions), or click **Manage Data** to register another database in place.
+    - Pick a configured DXDB (`.dxdb` / `.dxdb.index`) or PostgreSQL connection (your most recently used connection is remembered across sessions), or click **Manage Data** to register another database in place.
 2. **Select Records & Events**:
     - Expand any record (`Record 1`, `Record 2`, ...) to check the full record and/or specific recorded **Events** (`Event 1`, `Event (Unnumbered)`, or multiple distinct occurrences sharing the same event number).
     - Events are tracked individually by row so overlapping or unnumbered events keep their exact start and end times.

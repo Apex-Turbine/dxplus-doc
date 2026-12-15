@@ -11,7 +11,7 @@
 
 | Extension / Store | Type | Read Support | Write Support | Primary Applications |
 | :--- | :--- | :--- | :--- | :--- |
-| **`.dxdb`** / **`.dxdb.index`** | SQLite Database (single file or sharded index) | Yes | Yes | DX+ DAQ, Online/Offline Analysis, Data Viewer, DB Manager |
+| **`.dxdb`** / **`.dxdb.index`** | DXDB Database (single file or sharded index) | Yes | Yes | DX+ DAQ, Online/Offline Analysis, Data Viewer, DB Manager |
 | **PostgreSQL** | Enterprise Relational / Timescale-compatible DBMS | Yes | Yes | DX+ Online/Offline Analysis, Data Viewer, DB Manager |
 | **`.h5`** (`APEX-H5`) | Hierarchical Data Format 5 container | Yes | Yes | DX+ Online/Offline Analysis, Data Viewer |
 | **`.datx`** / **`.datx_index`** | Dewesoft / DSPCon binary container & multi-file index | Yes | Yes | DX+ Online/Offline Analysis, Data Viewer, DB Manager |
@@ -23,9 +23,9 @@
 
 ---
 
-## 1. SQLite (`.dxdb` / `.dxdb.index`) & PostgreSQL Schema
+## 1. DXDB (`.dxdb` / `.dxdb.index`) & PostgreSQL Schema
 
-Both SQLite and PostgreSQL storage drivers share the standard **APEX Phoenix Database Schema**. All timestamps across tables and messages are stored as **64-bit unsigned/signed integers in nanoseconds since Unix epoch (UTC)**.
+Both DXDB and PostgreSQL storage drivers share the standard **APEX Phoenix Database Schema**. All timestamps across tables and messages are stored as **64-bit unsigned/signed integers in nanoseconds since Unix epoch (UTC)**.
 
 ### Core Tables
 
@@ -42,7 +42,7 @@ Both SQLite and PostgreSQL storage drivers share the standard **APEX Phoenix Dat
 
 When high-throughput DAQ setups enable file splitting (**Time**, **Size**, or **Event**) or partitioning (**None**, **Sources**, **Streams**):
 
-- Data partitions are written into linked SQLite shard files referenced through `tables_json` (`parts[].location` and optional `parts[].recordNumber`).
+- Data partitions are written into linked DXDB shard files referenced through `tables_json` (`parts[].location` and optional `parts[].recordNumber`).
 - Opening the master **`.dxdb.index`** file in [DX+ Data Viewer](../DX+Viewer/DX+DataViewer/README.md), [DX+ Offline Analysis](../DX+OfflineAnalysis/README.md), or [DX+ DB Manager](../Tools/DB%20Manager/README.md) automatically resolves, attaches, and unions all external shard tables transparently.
 
 > [!NOTE]
@@ -55,7 +55,7 @@ When high-throughput DAQ setups enable file splitting (**Time**, **Size**, or **
 ### APEX HDF5 (`.h5`)
 
 - Written and read via **APEX-H5 Output** (`HDF5Output`) and **APEX-H5 Input** (`HDF5Input`) components with configurable **Write Interval (`commit_time`)** and **Event Mode** (`only_data_points` when reading).
-- **Performance Advisory**: Multi-channel playback directly from `.h5` files in DX+ Viewer can incur higher latency when many plots are open simultaneously. For interactive multi-plot playback and post-test querying, **SQLite (`.dxdb`)** or **PostgreSQL** is recommended.
+- **Performance Advisory**: Multi-channel playback directly from `.h5` files in DX+ Viewer can incur higher latency when many plots are open simultaneously. For interactive multi-plot playback and post-test querying, **DXDB (`.dxdb`)** or **PostgreSQL** is recommended.
 
 ### DATX & Multi-Part Index (`.datx` / `.datx_index`)
 

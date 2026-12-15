@@ -2,7 +2,7 @@
 
 **DX+ Remote Viewer** (`DX+RemoteViewer.exe`) monitors **live network telemetry streams** broadcast from [DX+ DAQ](../../DX+DAQ/outputs/transmit.md), [DX+ Online Analysis](../../DX+OnlineAnalysis/outputs.md#transmit-dxnet), [DXNet Bridge (OPC UA)](../../Services/DXNet%20Bridge%20%28OPCUA%29/README.md), or [DXNet Bridge (PLC)](../../Services/DXNet%20Bridge%20%28PLC%29/README.md) — allowing engineering, control-room, and remote workstations to inspect test data in real time without touching the primary DAQ host.
 
-For lightweight desktop, tablet, and Android field monitoring, the cross-platform **DXNet-Rx** (`DXPlus-ViewApp`) companion viewer connects to the same ZeroMQ (`tcp://`) and WebSocket (`ws://`) publishers with hardware-accelerated dashboards.
+For lightweight desktop, tablet, and Android field monitoring, the cross-platform **DXNet-Rx** (`DXPlus-ViewApp`) companion viewer connects to the same DXNet (`tcp://`) and WebSocket (`ws://`) publishers with hardware-accelerated dashboards.
 
 Once connected, Remote Viewer uses the same plotting workspace as every DX+ viewer — see [Viewer General](../General/README.md) for the ribbons, plot types, and live limit indicators.
 

@@ -1,6 +1,6 @@
 # DX+ DB Manager
 
-**DX+ DB Manager** (`dx+dbmanager.exe`, built on *PhoenixFoundry*) is the desktop engineering application for inspecting, plotting, event-tagging, maintaining, converting, and exporting **APEX DX+** telemetry databases (`.dxdb`, `.dxdb.index`, SQLite, PostgreSQL) and binary recordings (`.rwx`, `.datx`, `.datx_index`).
+**DX+ DB Manager** (`dx+dbmanager.exe`, built on *PhoenixFoundry*) is the desktop engineering application for inspecting, plotting, event-tagging, maintaining, converting, and exporting **APEX DX+** telemetry databases (DXDB `.dxdb` / `.dxdb.index`, PostgreSQL) and binary recordings (`.rwx`, `.datx`, `.datx_index`).
 
 ---
 
@@ -9,7 +9,7 @@
 ```mermaid
 flowchart TD
     subgraph Inputs["Telemetry Databases & Binary Files"]
-        DB["SQLite (.dxdb / .dxdb.index) & PostgreSQL"]
+        DB["DXDB (.dxdb / .dxdb.index) & PostgreSQL"]
         FILES["Binary Containers (.rwx / .datx / .datx_index)"]
     end
 
@@ -30,8 +30,8 @@ flowchart TD
 
 | Adapter Name | Native Identifier | Formats / Transport | Role |
 | :--- | :--- | :--- | :--- |
-| **DXDB / SQLite Reader** | `DXDBReader` | `.dxdb`, `.dxdb.index`, `.db`, `.sqlite` | Reads SQLite databases including multi-part sharded archives. |
-| **DXDB / SQLite Writer** | `DXDBWriter` | `.dxdb`, `.db`, `.sqlite` | Creates or clones SQLite stores (`Single`, `Per Source`, `Per Stream`). |
+| **DXDB Reader** | `DXDBReader` | `.dxdb`, `.dxdb.index`, `.db` | Reads DXDB databases including multi-part sharded archives. |
+| **DXDB Writer** | `DXDBWriter` | `.dxdb`, `.dxdb.index`, `.db` | Creates or clones DXDB stores (`Single`, `Per Source`, `Per Stream`). |
 | **PostgreSQL Database Reader** | `PostgreSQL Database Reader` | Network / URI | Reads enterprise PostgreSQL telemetry databases. |
 | **PostgreSQL Database Writer** | `PsqlDBWriter` | Network / URI | Writes records into PostgreSQL stores. |
 | **RWX File Reader / Writer** | `RwxReader` / `RWXWriter` | `.rwx` | Reads and exports high-throughput APEX RWX containers. |
@@ -55,8 +55,8 @@ dx+dbmanager.exe
 ### 1. Connecting to & Switching Between Databases
 
 1. Click **Connect DB** on the top ribbon.
-2. In **Connect to Database**, choose **`DXDB / SQLite Reader`** *(or **`PostgreSQL Database Reader`**)*:
-    - **SQLite / `.dxdb` / `.dxdb.index`**: Click **Browse...** to select your local database file.
+2. In **Connect to Database**, choose **`DXDB Reader`** *(or **`PostgreSQL Database Reader`**)*:
+    - **DXDB (`.dxdb` / `.dxdb.index`)**: Click **Browse...** to select your local database file.
     - **PostgreSQL**: Complete the generated connection fields (`host`, `port`, `user`, `password`, `database`).
 3. Click **Connect**. The session appears in the ribbon's **Active DB** dropdown, allowing multiple open databases simultaneously, while the left tree lists every **Record** (`Record 1`, ...) and child **Event** (`Event 1`, ...).
 4. Use **Active DB** to switch sessions or **Close DB** to disconnect.
@@ -95,7 +95,7 @@ Click **Export CSV** on the ribbon:
 ### 5. Exporting & Importing Binary Files (`.datx`, `.rwx`, `.dxdb`)
 
 - **Export File (`.datx` / `.rwx`)**: Click **Export File**, select `DATX File Writer` *(requires identical sample rates within a single `.datx`)* or `RWX File Writer` *(requires identical or power-of-2 rates within one `.rwx`)*, select the layout (**`Single File`**, **`Channels`**, or **`Sample Rate`**), and click **Export**. Part filenames inherit `GraphJson` logical channel names automatically.
-- **Export DXDB**: Click **Export DXDB**, select `DXDBWriter` or `PsqlDBWriter`, target path, and SQLite partition mode (**`Single`**, **`Per Source`**, **`Per Stream`**).
+- **Export DXDB**: Click **Export DXDB**, select `DXDBWriter` or `PsqlDBWriter`, target path, and DXDB partition mode (**`Single`**, **`Per Source`**, **`Per Stream`**).
 - **Import File**: Click **Import File**, pick `RWX File Reader` or `DATX File Reader`, select your `.rwx` / `.datx` / `.datx_index` source, and import into the **Current Active DB** or synthesize a **New Database** *(auto-connected in-session upon completion)*.
 
 ### 6. Database Maintenance, Merging & SQL Console (`Database Tools`)

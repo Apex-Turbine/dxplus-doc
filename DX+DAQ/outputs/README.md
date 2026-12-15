@@ -3,7 +3,7 @@
 The **Outputs** pane controls where the data flowing through your DAQ design is sent. Each output is configured on its own tab, and any combination of outputs can be enabled at the same time.
 
 * [**Viewer**](viewer.md) — selects which streams are forwarded to the DX+ Viewer for live plotting.
-* [**Store (SQLite)**](sqlite.md) — records selected streams to a SQLite (`.dxdb`) database on disk.
+* [**Store (DXDB)**](sqlite.md) — records selected streams to a DXDB (`.dxdb` / `.dxdb.index`) database on disk.
 * [**Transmit**](transmit.md) — publishes selected streams over the network so remote DX+ Viewer instances can subscribe.
 
 > [!NOTE]

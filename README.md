@@ -5,7 +5,7 @@
 
 ![APEX DX+ Logo](images/dxplus-logo-dark.svg)
 
-**APEX DX+** is a multi-purpose platform for high-speed data acquisition, real-time streaming signal processing, post-test engineering analysis, live remote monitoring, and industrial protocol bridging. Built on the native **Phoenix** C++20 processing engine and Qt 6 desktop applications, DX+ stores telemetry in open **SQLite (`.dxdb`)** and **PostgreSQL** databases alongside industry-standard binary file formats (`.datx`, `.rwx`, `.pkx`, `.h5`).
+**APEX DX+** is a multi-purpose platform for high-speed data acquisition, real-time streaming signal processing, post-test engineering analysis, live remote monitoring, and industrial protocol bridging. Built on the native **Phoenix** C++20 processing engine and Qt 6 desktop applications, DX+ stores telemetry in open **DXDB (`.dxdb`)** and **PostgreSQL** databases alongside industry-standard binary file formats (`.datx`, `.rwx`, `.pkx`, `.h5`).
 
 > [!TIP]
 > New to DX+? Follow the **[APEX DX+ Quick Start Guide](quick-start.md)** to set up **ApexLM**, acquire and stream channels in `DX+ DAQ`, view live data, and inspect runs in `DX+ Data Viewer`.
@@ -29,8 +29,8 @@ flowchart LR
     end
 
     subgraph Transport["Telemetry Bus & Storage"]
-        DXNET["DXNet ZeroMQ Streams + mDNS<br/>Ports 27026 / 27126-27176"]
-        DB["Databases<br/>SQLite (.dxdb / .dxdb.index) & PostgreSQL"]
+        DXNET["DXNet Streams + mDNS<br/>Ports 27026 / 27126-27176"]
+        DB["Databases<br/>DXDB (.dxdb / .dxdb.index) & PostgreSQL"]
         FILES["Binary Files<br/>.datx, .rwx, .pkx, .h5"]
     end
 
@@ -71,7 +71,7 @@ flowchart LR
 | Module | Description | Documentation |
 | :--- | :--- | :--- |
 | **Getting Started** | Platform overview, system requirements, installer, **ApexLM** licensing, quick starts, and file/DB formats. | [Getting Started](introduction/README.md) |
-| **DX+ DAQ** | Table-driven hardware setup (`.dxt`), integrated devices, receivers, per-stream DSP, SQLite recording, and network transmit. | [DX+ DAQ Guide](DX+DAQ/README.md) |
+| **DX+ DAQ** | Table-driven hardware setup (`.dxt`), integrated devices, receivers, per-stream DSP, DXDB recording, and network transmit. | [DX+ DAQ Guide](DX+DAQ/README.md) |
 | **DX+ Online Analysis** | Visual node-graph pipeline designer (`.dpd`), real-time streaming DSP, triggers, solution fits, models, and live outputs. | [DX+ Online Analysis Guide](DX+OnlineAnalysis/README.md) |
 | **DX+ Offline Analysis** | Post-test database querying, multi-source/reference disambiguation, DSP pipelines, and headless CLI execution. | [DX+ Offline Analysis Guide](DX+OfflineAnalysis/README.md) |
 | **DX+ Viewer** | The shared viewer workspace — ribbons, plot types, DAQ Control, and limit alarms — used by Remote Viewer, Data Viewer, DX+ DAQ, DX+ Online Analysis, and DX+ Offline Analysis. | [DX+ Viewer Guide](DX+Viewer/README.md) |

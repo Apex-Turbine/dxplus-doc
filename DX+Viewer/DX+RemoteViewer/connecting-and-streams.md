@@ -1,6 +1,6 @@
 # Connecting & Discovering Streams
 
-**DX+ Remote Viewer** subscribes directly to live **DX+Net** (ZeroMQ) publishers and compatible stream sources without interrupting acquisition on the transmitting host.
+**DX+ Remote Viewer** subscribes directly to live **DXNet Transmit** publishers and compatible stream sources without interrupting acquisition on the transmitting host.
 
 ---
 
@@ -20,8 +20,8 @@
 | :--- | :--- | :--- |
 | **DX+ DAQ (`Transmit` tab)** | **`27026`** | Configurable in the [DAQ Transmit Output](../../DX+DAQ/outputs/transmit.md) tab. |
 | **DX+ Online Analysis (`DX+Net Transmitter`)** | **`27026`** *(or auto `-1`)* | Sequential multi-instance transmitters also use **`27126`–`27176`**. |
-| **DXNet Bridge (OPC UA)** | **`27126`** | ZeroMQ REP control + PUB streaming (`27127`). |
-| **DXNet Bridge (PLC)** | **`27136`** | ZeroMQ REP control + PUB streaming (`27137`). |
+| **DXNet Bridge (OPC UA)** | **`27126`** | DXNet Transmit control + streaming (`27127`). |
+| **DXNet Bridge (PLC)** | **`27136`** | DXNet Transmit control + streaming (`27137`). |
 | **mDNS Discovery** | **`5353`** (UDP Multicast `224.0.0.251`) | Required for automatic LAN **Discover**; manual IP:Port works across routed subnets/VPNs when multicast is blocked. |
 
 > [!WARNING]

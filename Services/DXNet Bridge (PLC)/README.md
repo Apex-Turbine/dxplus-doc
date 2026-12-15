@@ -1,6 +1,6 @@
 # DXNet Bridge (PLC)
 
-**DXNet Bridge (PLC)** (`dx+plc.exe`) is a bidirectional desktop bridge connecting **Allen-Bradley ControlLogix 5575 (`1756-L75`)** and **ControlLogix 5563 (`1756-L63`)** Programmable Logic Controllers over **EtherNet/IP (CIP Port `44818`)** with **APEX DX+ / Phoenix DXPNet** high-speed ZeroMQ telemetry streams.
+**DXNet Bridge (PLC)** (`dx+plc.exe`) is a bidirectional desktop bridge connecting **Allen-Bradley ControlLogix 5575 (`1756-L75`)** and **ControlLogix 5563 (`1756-L63`)** Programmable Logic Controllers over **EtherNet/IP (CIP Port `44818`)** with **APEX DX+ / DXNet** high-speed telemetry streams.
 
 ---
 
@@ -16,7 +16,7 @@ flowchart LR
         WRITE["Write Mode (DX+ to PLC)<br/>Reductions, Scale/Clamp, Conditions & Rate Limit"]
     end
 
-    DXP["APEX DX+ / Phoenix DXPNet<br/>(ZeroMQ Streams & mDNS)"]
+    DXP["APEX DX+ / DXNet<br/>(DXNet Streams & mDNS)"]
 
     PLC <-->|"EtherNet/IP (CIP :44818)"| CONN
     CONN --> READ

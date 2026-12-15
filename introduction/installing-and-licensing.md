@@ -116,7 +116,7 @@ Processors, sinks, and file/stream modules check out named features when initial
 | `VIRTUAL-MODELS` | `COUNTED` | `10` | 3D Model Viewer & Model Publisher |
 | `VIDEO-STREAM` | `COUNTED` | `10` | Synchronized video capture, storage, and playback |
 | `AEROMECHANICS-PROCESSING` | `COUNTED` | `15` | Aeromechanics analysis components |
-| `DBMS` | `COUNTED` | `30` | Database writer/reader access (`SQLite` `.dxdb` & `PostgreSQL`) |
+| `DBMS` | `COUNTED` | `30` | Database writer/reader access (`DXDB` `.dxdb` & `PostgreSQL`) |
 | `DXNET-TX` | `INCLUDED` | — | `DX+Net Transmitter` output |
 | `DXNET-RX` | `ACCRUAL` | — | `DX+Net Receiver` / remote subscription seats |
 | `DXNET-CONTROL` | `ACCRUAL` | — | Remote DAQ control |

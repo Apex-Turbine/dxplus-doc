@@ -15,7 +15,7 @@
 - **Loaded Plot Setups Cause Playback Lag** - Loaded plot setups cause lag during file playback
 
 ### Core Functionality Issues
-- **RWX File in Stream Selection Crash** - Attempting to load an RWX file into the Stream Selection element can crash Offline Analysis (only SQLite files are supported)
+- **RWX File in Stream Selection Crash** - Attempting to load an RWX file into the Stream Selection element can crash Offline Analysis (only DXDB files are supported)
 - **Slow Submit Setup in Table Setup** - Submitting a setup in the table setup process can occasionally take a long time
 - **Rapid Submit Design Issues** - Opening and submitting designs in quick succession in DX+ Analysis can cause issues, such as the submit button getting stuck spinning after cancelling a long submit, or false "Submit In Progress" / "Finishing model load" warnings
 - **IIR Filter Order Parameter Default Value** - IIR filter order parameter reverts to default value (6) when reopening the filtering settings panel, even after saving a different value
@@ -28,9 +28,9 @@
 ### Viewer Issues
 - **Y2 Axis Display Problem** - Y2 axis doesn't appear in plot options and changing values in ribbon doesn't work
 - **HDF5 Format Limitations** - DX+ Viewer can only play back a limited number of plots at a time from APEX-H5 files before significant slowdown
-    - APEX still recommends SQLite format for performance reasons and direct compatibility with file viewing and post processing
-- **Campbell Plot Display Delay** - Delay in Campbell plot displaying graph in DX+ Offline/Viewer through SQLite file - plots may need to be maximized to update
-- **Time/History Plot Duration Issues** - SQLite Data Store (DX+ Viewer) - Time/History Plots durations run past their length
+    - APEX still recommends DXDB format for performance reasons and direct compatibility with file viewing and post processing
+- **Campbell Plot Display Delay** - Delay in Campbell plot displaying graph in DX+ Offline/Viewer through DXDB file - plots may need to be maximized to update
+- **Time/History Plot Duration Issues** - DXDB Data Store (DX+ Viewer) - Time/History Plots durations run past their length
 - **Grid Clipping on Window Resize** - Viewer grids become clipped when window resized too small
 - **Text Scaling Issues** - Text on Graphic Plots (Text, Thermometer, LED) does not always scale correctly
 - **Clear Button Functionality** - Clear button does not clear cursors

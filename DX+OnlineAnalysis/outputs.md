@@ -6,7 +6,7 @@ Add outputs from the **DX+ Outputs** dock along the bottom of the Designer using
 *A Viewer output selected — its Inputs tree (right) chooses which elements feed it*
 
 ![DX+ Outputs Dock](images/dxplus-outputs.png)
-*DX+ Outputs dock with Viewer, SQLite, and Transmit outputs*
+*DX+ Outputs dock with Viewer, DXDB, and Transmit outputs*
 
 Each output appears as an icon in the dock. Select it to open its settings in the right-hand panel, where the **Inputs** tree chooses which elements and streams flow into it. You can also route an element to outputs from the **Outputs** list at the bottom of that element's settings.
 
@@ -43,7 +43,7 @@ Publishes formatted telemetry packets to an **iDDS** network, with a node ID *(d
 
 | Output | Format / Target | Key Settings |
 | :--- | :--- | :--- |
-| **SQLite** | `.dxdb` / `.dxdb.index` | **Database File** *(default `output.dxdb`)*, **Commit Time** (`1.00 s`), **All Data** *(checked = record continuously while recording is active; unchecked = events only)*, **Optimize** (index on close), and **File Splitting** (**Remove Indexes**, **Partition Data By** `None` / `Sources` / `Streams`, **Split Files By** `None` / `Size` / `Time` / `Event`, **Split Value**). *License: `DBMS`* |
+| **DXDB** | `.dxdb` / `.dxdb.index` | **Database File** *(default `output.dxdb`)*, **Commit Time** (`1.00 s`), **All Data** *(checked = record continuously while recording is active; unchecked = events only)*, **Optimize** (index on close), and **File Splitting** (**Remove Indexes**, **Partition Data By** `None` / `Sources` / `Streams`, **Split Files By** `None` / `Size` / `Time` / `Event`, **Split Value**). *License: `DBMS`* |
 | **PSQL Database** | PostgreSQL server | **Host** (`localhost`), **Port** (`5432`), **Username**, **Password**, **Database**, **Data Table** (`APEX_DATA`), **Insert Method** (`Standard`, `Pipeline`, `Copy`), **Connections**, **Update Rate** (`1.0 s`), **All Data**. *License: `DBMS`* |
 | **APEX-H5** | `.h5` HDF5 container | **H5 File Path**, **Write Interval** (`1.0 s`), **Event Mode**. *License: `APEX-FILE-STANDARD`* |
 | **DATX File Writer** | `.datx` / `.datx_index` | **Monitor Directory** (`/data/monitor`), **Event Directory** (`/data/event`), **Events Only**, **Group by Sample Rate**, **FileParts** (`Single File`, `Sample Rate`, `Channels`), **FileSplitCondition** (`None`, `Time`, `Size`, `Event`), **FileSplitValue**. *(`Single File` requires identical sample rates on all streams in the file.)* |

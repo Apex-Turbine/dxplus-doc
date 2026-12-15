@@ -1,8 +1,8 @@
-# Store (SQLite)
+# Store (DXDB)
 
 ![daq store](../images/daq-store.png)
 
-The **Store** tab records selected streams to a SQLite database (`.dxdb`) on disk.
+The **Store** tab records selected streams to a DXDB database (`.dxdb` / `.dxdb.index`) on disk.
 
 ## Settings
 

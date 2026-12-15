@@ -23,6 +23,6 @@
 
 ## Storage, Databases & Industrial Connectivity
 
-- **Databases**: Write and query **SQLite** (`.dxdb` single file or `.dxdb.index` sharded sets) and **PostgreSQL** telemetry stores.
+- **Databases**: Write and query **DXDB** (`.dxdb` single file or `.dxdb.index` sharded sets) and **PostgreSQL** telemetry stores.
 - **Binary & Text Formats**: Read and export **`.rwx`**, **`.pkx`**, **`.datx`** / **`.datx_index`**, **`.h5`** (`APEX-H5`), and multi-rate time-synchronized **`.csv`**.
 - **Enterprise Bridges**: Stream live plant and test-stand tags bidirectionally between DX+ and **OPC UA** servers/clients or **Allen-Bradley ControlLogix (`1756-L75` / `1756-L63`)** PLCs over EtherNet/IP (CIP).

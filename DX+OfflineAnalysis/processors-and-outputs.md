@@ -32,7 +32,7 @@ Attach one or more outputs in the **DX+ Outputs** dock (note that file/database 
 | Offline Output | Destination / Role | Key Configuration |
 | :--- | :--- | :--- |
 | **Viewer** | Interactive embedded post-test Viewer | Supports all [Time-Based](../DX+Viewer/General/time-based-plots.md), [Frequency-Based](../DX+Viewer/General/frequency-based-plots.md), `Table`, 3D `Model Viewer`, and `Video` plots with **Time Sync**, playback slider, and single-step controls. |
-| **SQLite** | New SQLite `.dxdb` / `.dxdb.index` database | Writes processed offline results to disk for archiving, sharing, or opening in [DX+ Data Viewer](../DX+Viewer/DX+DataViewer/README.md) and [DX+ DB Manager](../Tools/DB%20Manager/README.md). |
+| **DXDB** | New DXDB `.dxdb` / `.dxdb.index` database | Writes processed offline results to disk for archiving, sharing, or opening in [DX+ Data Viewer](../DX+Viewer/DX+DataViewer/README.md) and [DX+ DB Manager](../Tools/DB%20Manager/README.md). |
 | **DATX Writer** | `.datx` / `.datx_index` | Exports processed streams into Dewesoft DATX containers (`Single File`, `Channels`, `Sample Rate`, or split thresholds). |
 | **RWX Writer** | `.rwx` | Exports processed streams into APEX RWX binary files (streams grouped into one `.rwx` must match in sample rate or differ by a power of 2). |
 

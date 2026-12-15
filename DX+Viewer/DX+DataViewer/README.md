@@ -1,6 +1,6 @@
 # DX+ Data Viewer
 
-**DX+ Data Viewer** (`DX+DataViewer.exe`) is the standalone post-test visualization application for inspecting recorded **DX+** telemetry across **SQLite (`.dxdb` / `.dxdb.index`)** and **PostgreSQL** databases as well as **`.datx` / `.datx_index`**, **`.rwx`**, **`.pkx`**, and **`.h5`** binary files.
+**DX+ Data Viewer** (`DX+DataViewer.exe`) is the standalone post-test visualization application for inspecting recorded **DX+** telemetry across **DXDB (`.dxdb` / `.dxdb.index`)** and **PostgreSQL** databases as well as **`.datx` / `.datx_index`**, **`.rwx`**, **`.pkx`**, and **`.h5`** binary files.
 
 Once a recording is open, Data Viewer uses the same plotting workspace as every DX+ viewer — see [Viewer General](../General/README.md) for the ribbons and plot types.
 

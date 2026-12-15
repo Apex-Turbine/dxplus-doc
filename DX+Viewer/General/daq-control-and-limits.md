@@ -14,7 +14,7 @@ A state badge displays the current acquisition engine lifecycle:
 - **`UNINITIALIZED`**: Graph not yet submitted or cleared.
 - **`STOPPED`**: Setup submitted and validated; acquisition paused.
 - **`RUNNING`**: Live data acquisition and DSP streaming active (`Start` toggles between running and stopped). Data is plotted and transmitted, **not** written to disk unless recording is active.
-- **`RECORDING`**: Active continuous recording to configured SQLite/PostgreSQL/file sinks (**All Data** enabled).
+- **`RECORDING`**: Active continuous recording to configured DXDB/PostgreSQL/file sinks (**All Data** enabled).
 - **`EVENT REC`**: Active discrete test event (`APEX_DATAPOINT`) recording.
 
 ### Acquisition & Event Buttons

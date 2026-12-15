@@ -92,7 +92,7 @@ At the bottom of the panel, **Outputs** lists every output in the design (groupe
 
 Click **Add Output** in the **DX+ Outputs** dock along the bottom to add an output. The menu is grouped into:
 
-- **Stores**: **PSQL Database** and **SQLite**.
+- **Stores**: **PSQL Database** and **DXDB**.
 - **Streams**: **Transmit** (DX+Net) and **iDDS**.
 - **Viewers**: **Viewer**.
 

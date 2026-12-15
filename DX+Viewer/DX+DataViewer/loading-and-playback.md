@@ -8,7 +8,7 @@
 
 ### Database Adapters (`File → Connect`)
 
-- **`DXDBReader` *(SQLite / `.dxdb` / `.dxdb.index`)***: Opens single `.dxdb` / `.sqlite` recordings or multi-part sharded **`.dxdb.index`** archives seamlessly.
+- **`DXDBReader` *(`.dxdb` / `.dxdb.index`)***: Opens single `.dxdb` recordings or multi-part sharded **`.dxdb.index`** archives seamlessly.
 - **`PostgreSQL` Reader**: Connects to centralized enterprise PostgreSQL telemetry databases via server URI/credentials.
 
 ### File Adapters (`File → Connect`)
@@ -18,7 +18,7 @@
 - **`APEX-H5` *(HDF5 `.h5`)***: Opens APEX HDF5 telemetry recordings.
 
 > [!NOTE]
-> **HDF5 Performance Recommendation:** Because `.h5` files do not share SQLite's indexed relational query tables, opening many simultaneous plots from an `.h5` file can slow playback. When possible, record to or convert datasets into **SQLite (`.dxdb`)** or **PostgreSQL** for responsive multi-plot inspection.
+> **HDF5 Performance Recommendation:** Because `.h5` files do not share DXDB's indexed relational query tables, opening many simultaneous plots from an `.h5` file can slow playback. When possible, record to or convert datasets into **DXDB (`.dxdb`)** or **PostgreSQL** for responsive multi-plot inspection.
 
 ---
 

@@ -38,7 +38,7 @@ You can freely assign custom names to the channels on **Streams** without breaki
 4. Its position in the list of mapped database sources.
 
 > [!CAUTION]
-> **RWX Files with Streams:** Do **not** load an `.rwx` file into **Streams** — doing so is a known crash vector in Offline Analysis. Use **SQLite (`.dxdb` / `.dxdb.index`)** or **PostgreSQL** databases with **Streams**, or inspect `.rwx` files directly in **[DX+ Data Viewer](../DX+Viewer/DX+DataViewer/README.md)**.
+> **RWX Files with Streams:** Do **not** load an `.rwx` file into **Streams** — doing so is a known crash vector in Offline Analysis. Use **DXDB (`.dxdb` / `.dxdb.index`)** or **PostgreSQL** databases with **Streams**, or inspect `.rwx` files directly in **[DX+ Data Viewer](../DX+Viewer/DX+DataViewer/README.md)**.
 
 ---
 
@@ -56,4 +56,4 @@ The **Inputs** tab provides one input component:
 
 - Switch between **Move Element Mode** and **Connect Element Mode** in the **Tools** ribbon to drag elements and wire connections from **Streams** to downstream [processors](processors-and-outputs.md).
 - Attach **Viewer** or offline writer components from **DX+ Outputs → Add Output**.
-- Save designs as `.dpd` or `.json` files (**Actions → Save Design**). Dragging a `.dpd`, `.json`, or `.dxdb`/`.sqlite` file directly onto the Designer canvas is also supported.
+- Save designs as `.dpd` or `.json` files (**Actions → Save Design**). Dragging a `.dpd`, `.json`, or `.dxdb`/`.dxdb.index` file directly onto the Designer canvas is also supported.

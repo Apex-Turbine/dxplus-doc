@@ -1,6 +1,6 @@
 # DXNet Bridge (OPC UA)
 
-**DXNet Bridge (OPC UA)** (`dx+opcua.exe`) is a bidirectional desktop gateway connecting industrial **OPC UA** automation servers and SCADA/DCS clients (`opc.tcp`) with **APEX DX+ / Phoenix DXPNet** high-speed ZeroMQ telemetry streams.
+**DXNet Bridge (OPC UA)** (`dx+opcua.exe`) is a bidirectional desktop gateway connecting industrial **OPC UA** automation servers and SCADA/DCS clients (`opc.tcp`) with **APEX DX+ / DXNet** high-speed telemetry streams.
 
 ---
 
@@ -18,7 +18,7 @@ flowchart LR
         MIRROR["Embedded Read-Only Mirror Server<br/>(opc.tcp :4850)"]
     end
 
-    DXP["APEX DX+ / Phoenix DXPNet<br/>(ZeroMQ Streams & mDNS)"]
+    DXP["APEX DX+ / DXNet<br/>(DXNet Streams & mDNS)"]
 
     OPC <-->|"opc.tcp"| CONN
     CONN --> READ
@@ -42,8 +42,8 @@ flowchart LR
 
 | Service | Default Port | Port Range | Transport | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
-| **DXNet Transmit (`OPC UA -> DX+`)** | `27126` | `27126` – `27176` | ZeroMQ REP + PUB | Control responder (`27126`) and high-rate data publisher (`27127`). |
-| **DXNet Receive Target (`DX+ -> OPC UA`)** | `27126` | `27126` – `27176` | ZeroMQ REQ + SUB | Queries `get_streams` / `PUB_INFO` on DX+ transmitters *(note: `DX+Daq` defaults to `27026`)*. |
+| **DXNet Transmit (`OPC UA -> DX+`)** | `27126` | `27126` – `27176` | DXNet Transmit | Control responder (`27126`) and high-rate data publisher (`27127`). |
+| **DXNet Receive Target (`DX+ -> OPC UA`)** | `27126` | `27126` – `27176` | DXNet Receiver | Queries `get_streams` / `PUB_INFO` on DX+ transmitters *(note: `DX+Daq` defaults to `27026`)*. |
 | **Embedded Mirror OPC UA Server** | `4850` | `1024` – `65535` | `opc.tcp` | Read-only mirror endpoint (`opc.tcp://0.0.0.0:4850/opcua/bridge/mirror/`). |
 | **Standard OPC UA Server / Test Server** | `4840` | `1024` – `65535` | `opc.tcp` | Default external server and `--test-server` endpoint (`opc.tcp://127.0.0.1:4840/freeopcua/server/`). |
 | **mDNS Discovery** | `5353` | Fixed | UDP Multicast | Advertises `_dxnet._tcp.local` on `224.0.0.251:5353`. |
@@ -120,4 +120,4 @@ dx+opcua.exe --test-client
 
 - **TX/RX Counters Not Incrementing**: Verify **Start DX+ Transmit** *(Read)* or **Start Inbound Bridge** *(Write)* has been toggled on (green indicator dot in header switch).
 - **Certificate / `Basic256Sha256` Failures**: Verify server trust-store acceptance of your client `.der`/`.pem` certificate and matching private key permissions.
-- **No Streams Discovered**: Confirm target DX+ transmitter port matches (`27026` vs `27126`–`27176`) and Windows Firewall allows ZeroMQ TCP connections and UDP `5353` mDNS.
+- **No Streams Discovered**: Confirm target DX+ transmitter port matches (`27026` vs `27126`–`27176`) and Windows Firewall allows DXNet TCP connections and UDP `5353` mDNS.

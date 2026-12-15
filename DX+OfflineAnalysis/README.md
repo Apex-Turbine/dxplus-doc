@@ -1,6 +1,6 @@
 # DX+ Offline Analysis
 
-**DX+ Offline Analysis** (`DX+AnalysisOffline.exe`) executes post-test signal processing and batch derivations across recorded **SQLite (`.dxdb` / `.dxdb.index`)** and **PostgreSQL** databases. Instead of processing entire datasets up front, Offline Analysis resolves multi-source records when you click **Process** and only processes the data each plot needs when it is opened or scrubbed.
+**DX+ Offline Analysis** (`DX+AnalysisOffline.exe`) executes post-test signal processing and batch derivations across recorded **DXDB (`.dxdb` / `.dxdb.index`)** and **PostgreSQL** databases. Instead of processing entire datasets up front, Offline Analysis resolves multi-source records when you click **Process** and only processes the data each plot needs when it is opened or scrubbed.
 
 ![DX+ Offline Analysis Designer Workspace](images/dxplus-designer.png)
 *DX+ Offline Analysis Designer canvas for building post-test processing designs*

@@ -13,7 +13,7 @@ Once your Online Analysis graph is wired and outputs are enabled, submit the des
 *Control group*
 
 1. Verify every input (**Receive** or **APEX-DS**) has completed **Pull Setup** and shows a non-zero stream badge.
-2. Confirm at least one output is added in **DX+ Outputs** (typically **Viewer**, plus optional **SQLite** / **PSQL Database** storage or **Transmit**).
+2. Confirm at least one output is added in **DX+ Outputs** (typically **Viewer**, plus optional **DXDB** / **PSQL Database** storage or **Transmit**).
 3. Save your `.dpd` design file (**Actions → Save Design**).
 4. Click **Submit Design** in the **Control** ribbon group.
 
