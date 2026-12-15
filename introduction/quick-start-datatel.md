@@ -47,9 +47,9 @@ Once the device element is placed on the canvas, connect to the hardware:
 
 - **Allow Invalid Calibration**: Enable if testing with cards that do not currently hold a valid calibration state; otherwise setup validation halts with an error.
 - **FIFO Mode** *(VTI)*:
-  - **Stop** *(default)*: Halts acquisition on FIFO overflow.
-  - **Overwrite**: Overwrites oldest buffered samples to prevent overflow (allows data loss).
-  - **Wait**: Stalls until samples are read (prevents data loss, but increases host memory consumption if the consumer falls behind).
+    - **Stop** *(default)*: Halts acquisition on FIFO overflow.
+    - **Overwrite**: Overwrites oldest buffered samples to prevent overflow (allows data loss).
+    - **Wait**: Stalls until samples are read (prevents data loss, but increases host memory consumption if the consumer falls behind).
 - **Channel List Dropdown**: Modify individual channels or use **Apply All** for **Function** (IEPE excitation current, Strain bridge parameters), **Sample Rate**, **Coupling**, **Mode**, and **Range**.
 
 ### Output: Viewer Element
@@ -109,6 +109,7 @@ Once the device element is placed on the canvas, connect to the hardware:
 
 > [!NOTE]
 > Offered plot types depend on the stream's domain:
+>
 > - **Frequency-domain streams**: Magnitude, Envelope, Mag+Env, Campbell, Zmod, Bar, Scope, Tracking, Bode, Table
 > - **Time-domain streams**: Scope, History, Strip, Scatter, Graphic (`Gauge`, `Text`, `Thermometer`, `LED`, `Bar`), Table
 

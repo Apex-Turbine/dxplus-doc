@@ -73,10 +73,10 @@ dx+plc.exe --config "C:\configs\dxnet_plc_bridge_config.json" --tray
 1. Set the top header switch to **Read (PLC -> DX+)** *(or press `Left`/`R`)*.
 2. Locate tags using **Search**, **PLC Filter**, **Scope Filter**, and **Subscribed Only**.
 3. Configure per-tag (or bulk-selected via **Apply to Selected**) metadata and acquisition mode:
-   - **`Units` & `Unit Domain`**: Auto-inferred when recognizable from tag metadata or suffixes *(e.g., `_RPM`, `_DegC`, `_kPa`, `STRING` -> `txt`)* with full manual dropdowns across standard Phoenix engineering units (`time - seconds (s)` domain by default).
-   - **`Mode` & `Rate / Deadband`**:
-     - **`Poll`**: Periodic CIP sampling from **`20 ms`** to **`60,000 ms`** *(default `100 ms`)*.
-     - **`On-Change (COV)`**: Publishes only when a tag value shifts beyond the configured **± deadband**.
+    - **`Units` & `Unit Domain`**: Auto-inferred when recognizable from tag metadata or suffixes *(e.g., `_RPM`, `_DegC`, `_kPa`, `STRING` -> `txt`)* with full manual dropdowns across standard Phoenix engineering units (`time - seconds (s)` domain by default).
+    - **`Mode` & `Rate / Deadband`**:
+        - **`Poll`**: Periodic CIP sampling from **`20 ms`** to **`60,000 ms`** *(default `100 ms`)*.
+        - **`On-Change (COV)`**: Publishes only when a tag value shifts beyond the configured **± deadband**.
 4. Select rows and click **Subscribe Selected** *(subscribed rows highlight in amber `#3d2b0d`)*.
 5. Confirm responder **Port** *(default **`27136`**; PUB on `27137`)* in **DXNet Transmit Settings (PLC -> DX+)** and click **Start DX+ Transmit**. Streams publish cleanly using the PLC variable name under the PLC connection Group/Source name and announce via `_dxnet._tcp.local` mDNS.
 
@@ -85,13 +85,13 @@ dx+plc.exe --config "C:\configs\dxnet_plc_bridge_config.json" --tray
 1. Toggle to **Write (DX+ -> PLC)** *(or press `Right`/`W`)*.
 2. In **DXNet Receive Settings**, click **Discover** or manually add a publisher `Host:Port` *(default `127.0.0.1:27126` or `27026` from `DX+Daq`)*.
 3. Double-click any `Read/Write` tag in **Writable ControlLogix Tags** (or click **Map Selected Tag...**) to configure:
-   - **DXNet Source Stream**: Pick Connection, Source, and Stream *(or `Manual Topic / Long ID Entry`)*.
-   - **Vector / Array Reduction**: `Pass-Through`, `Max`, `Min`, `Average`, `RMS`, `Peak-to-Peak`, `Std Dev`, `Median`, `Sum`, `First [0]`, `Last [-1]`, or `Element at Index [i]`.
-   - **Transform & Boolean Interlocks**:
-     - **Direct Value** *(coerced to CIP tag type)*
-     - **Linear Scale / Clamp** (`Scale (m)`, `Offset (b)`, `Clamp Min` / `Clamp Max`)
-     - **Boolean Condition (BOOL Output)**: Combine up to two threshold comparisons (`>`, `>=`, `<`, `<=`, `==`, `!=` joined by `&&` or `||`), configurable **Hysteresis / Deadband** to prevent relay chatter, and optional **`!` Invert**, previewed live in **Expression Preview**.
-   - **Backplane Protection (Rate Limiting)**: Set **Max Write Rate (Hz)** (`0 Hz` = unlimited, e.g., `10.00 Hz` = 100 ms min interval), keep **Flush trailing value after rate window** checked so final steady values land cleanly, and optionally enable **Write on value change only**.
+    - **DXNet Source Stream**: Pick Connection, Source, and Stream *(or `Manual Topic / Long ID Entry`)*.
+    - **Vector / Array Reduction**: `Pass-Through`, `Max`, `Min`, `Average`, `RMS`, `Peak-to-Peak`, `Std Dev`, `Median`, `Sum`, `First [0]`, `Last [-1]`, or `Element at Index [i]`.
+    - **Transform & Boolean Interlocks**:
+        - **Direct Value** *(coerced to CIP tag type)*
+        - **Linear Scale / Clamp** (`Scale (m)`, `Offset (b)`, `Clamp Min` / `Clamp Max`)
+        - **Boolean Condition (BOOL Output)**: Combine up to two threshold comparisons (`>`, `>=`, `<`, `<=`, `==`, `!=` joined by `&&` or `||`), configurable **Hysteresis / Deadband** to prevent relay chatter, and optional **`!` Invert**, previewed live in **Expression Preview**.
+    - **Backplane Protection (Rate Limiting)**: Set **Max Write Rate (Hz)** (`0 Hz` = unlimited, e.g., `10.00 Hz` = 100 ms min interval), keep **Flush trailing value after rate window** checked so final steady values land cleanly, and optionally enable **Write on value change only**.
 4. Click **Save Mapping**, toggle mappings on/off individually with the **Active** checkbox, and click **Start Inbound Bridge**.
 
 ---
@@ -100,11 +100,11 @@ dx+plc.exe --config "C:\configs\dxnet_plc_bridge_config.json" --tray
 
 - **JSON Configuration (`dxnet-plc-bridge.v1`)**: Use **Save Config / Load Config** to persist connections, Poll/COV rates, DXNet endpoints, and Write transforms. If a PLC is offline at config load time, `DXNet Bridge (PLC)` preserves its saved subscriptions/mappings as `Offline` and activates them automatically once **Refresh Tags** succeeds.
 - **Built-In ControlLogix CIP Test Server & Client**:
-  ```powershell
-  # Simulate ControlLogix L75/L63 hardware on 127.0.0.1:44818 (--model 1756-L63 for 500B legacy test)
-  dx+plc.exe --test-server --model 1756-L75 --channels 0
+    ```powershell
+    # Simulate ControlLogix L75/L63 hardware on 127.0.0.1:44818 (--model 1756-L63 for 500B legacy test)
+    dx+plc.exe --test-server --model 1756-L75 --channels 0
 
-  # Inspect tags & test writes directly
-  dx+plc.exe --test-client --ip 127.0.0.1:44818 --slot 0 --auto-connect
-  ```
+    # Inspect tags & test writes directly
+    dx+plc.exe --test-client --ip 127.0.0.1:44818 --slot 0 --auto-connect
+    ```
 - **Diagnostics**: Click **Logs** *(unread warning/error badge)* to filter (`All`, `Warnings & Errors`, `Errors Only`), search, and copy diagnostic logs.

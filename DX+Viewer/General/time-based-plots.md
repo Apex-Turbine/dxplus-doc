@@ -26,10 +26,10 @@ Plots time-domain data over a configurable sliding time window.
 
 - **Axes**: X-axis can display time or another signal.
 - **Automatic `32,768`-Point Min/Max Decimation**:
-  - Once plotted data exceeds **32,768 points**, History automatically computes pairwise extrema over consecutive 4-point groups (**`4 points -> min + max = 2 points`**) and re-applies decimation as new samples arrive.
-  - This preserves true peak-to-peak signal envelopes while capping memory and maintaining smooth 60 Hz rendering regardless of sample rate:
-    - At **`1 S/s`**, History displays up to **32,768 seconds** (~9.1 hours) undecimated.
-    - At **`100 kS/s`**, min/max envelope decimation engages above **`0.32768 seconds`**.
+    - Once plotted data exceeds **32,768 points**, History automatically computes pairwise extrema over consecutive 4-point groups (**`4 points -> min + max = 2 points`**) and re-applies decimation as new samples arrive.
+    - This preserves true peak-to-peak signal envelopes while capping memory and maintaining smooth 60 Hz rendering regardless of sample rate:
+        - At **`1 S/s`**, History displays up to **32,768 seconds** (~9.1 hours) undecimated.
+        - At **`100 kS/s`**, min/max envelope decimation engages above **`0.32768 seconds`**.
 - **History Plot Options**: Adds a dedicated **History** options tab for controlling window duration.
 
 ![History Plot Options](images/history-options.png)
@@ -57,8 +57,8 @@ Displays the current value of each signal as an individual plotted marker point.
 ![Scatter Plot](images/scatter-plot.png)
 
 - **Two Operating Modes**:
-  1. **Signal Index Mode**: Drag one or more signals onto the plot to plot each signal's current value against its index/order.
-  2. **Reference Mode**: Drag a signal together with a reference parameter simultaneously to plot the signal's current value versus the reference's current value.
+    1. **Signal Index Mode**: Drag one or more signals onto the plot to plot each signal's current value against its index/order.
+    2. **Reference Mode**: Drag a signal together with a reference parameter simultaneously to plot the signal's current value versus the reference's current value.
 - **Scatter Trace Options**: The **Traces** tab includes a **Scatter** sub-tab where individual traces can be pinned to fixed X-axis positions (defaults to index order).
 
 ![Scatter Plot Trace Options](images/scatter-options.png)
@@ -120,8 +120,8 @@ Filled horizontal or vertical magnitude bar meter *(switchable via **Right-Click
 Displays both time-domain and frequency-domain stream values in a sortable spreadsheet-style table *(click any column header to sort)*.
 
 - **Right-Click → Numeric Format**:
-  - **Alignment**: `Left`, `Center`, or `Right`
-  - **Format**: `Fixed`, `Scientific`, or `General`
-  - **Precision**: Decimal places (or significant digits in General format; default `3`)
-  - **Field Width**: Minimum width per value (`0` = no padding)
+    - **Alignment**: `Left`, `Center`, or `Right`
+    - **Format**: `Fixed`, `Scientific`, or `General`
+    - **Precision**: Decimal places (or significant digits in General format; default `3`)
+    - **Field Width**: Minimum width per value (`0` = no padding)
 - **Notes**: Table plots have no axes, legend, or trace options. Combining incompatible vector dimensions in one table emits an **Incompatible Table Data** warning.

@@ -59,10 +59,10 @@ Shortcuts are in the **Start menu** under **APEX DX+** and **APEX LM**. To add o
 2. Open the **Devices** panel and add a physical hardware device (`Mecalc`, `Scanivalve`, `VTI`, `Datatel`, `NI`, `Pacific`, `HGL`, etc.) or select a **Simulator / Virtual Device** for testing ([Devices Reference](DX+DAQ/devices/README.md)).
 3. Configure channel calibration, EU scaling, filtering, FFT, and peak extraction directly in the tabular setup grid ([Table Operations](DX+DAQ/general/table-operations.md)).
 4. Enable outputs under **Outputs**:
-   - **SQLite / PostgreSQL Store** for `.dxdb` persistent recording ([SQLite Output](DX+DAQ/outputs/sqlite.md)).
-   - **DXNet Transmit** (`27026` / ZeroMQ) for live network streaming ([Transmit Output](DX+DAQ/outputs/transmit.md)).
+    - **SQLite / PostgreSQL Store** for `.dxdb` persistent recording ([SQLite Output](DX+DAQ/outputs/sqlite.md)).
+    - **DXNet Transmit** (`27026` / ZeroMQ) for live network streaming ([Transmit Output](DX+DAQ/outputs/transmit.md)).
 5. Click **Submit** on the ribbon to start streaming and **Record** when ready to capture test data.
-   - Hardware-specific walkthroughs: [Datatel Quick Start](introduction/quick-start-datatel.md) · [VTI Quick Start](introduction/quick-start-vti.md).
+    - Hardware-specific walkthroughs: [Datatel Quick Start](introduction/quick-start-datatel.md) · [VTI Quick Start](introduction/quick-start-vti.md).
 
 ---
 

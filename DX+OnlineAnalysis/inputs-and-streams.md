@@ -18,8 +18,8 @@ Subscribes to live telemetry streams published by [DX+ DAQ (`Transmit`)](../DX+D
 
 - **Address** and **Port**: The publisher's IP address and port *(port default `27126`)*. Click **Discover** to find publishers on the local network instead; the selected one is shown under **Service**.
 
-  > [!NOTE]
-  > **DX+ DAQ**'s **Transmit** output defaults to port **`27026`**, not `27126`. To receive from DX+ DAQ, enter `27026` (or the port set in DAQ) or use **Discover**.
+    > [!NOTE]
+    > **DX+ DAQ**'s **Transmit** output defaults to port **`27026`**, not `27126`. To receive from DX+ DAQ, enter `27026` (or the port set in DAQ) or use **Discover**.
 - **Pull Setup**: **Must be clicked** after entering or changing the address so Online Analysis reads the publisher's stream list and engineering units for downstream wiring.
 - **License Feature**: `DXNET-RX`.
 

@@ -56,8 +56,8 @@ dx+dbmanager.exe
 
 1. Click **Connect DB** on the top ribbon.
 2. In **Connect to Database**, choose **`DXDB / SQLite Reader`** *(or **`PostgreSQL Database Reader`**)*:
-   - **SQLite / `.dxdb` / `.dxdb.index`**: Click **Browse...** to select your local database file.
-   - **PostgreSQL**: Complete the generated connection fields (`host`, `port`, `user`, `password`, `database`).
+    - **SQLite / `.dxdb` / `.dxdb.index`**: Click **Browse...** to select your local database file.
+    - **PostgreSQL**: Complete the generated connection fields (`host`, `port`, `user`, `password`, `database`).
 3. Click **Connect**. The session appears in the ribbon's **Active DB** dropdown, allowing multiple open databases simultaneously, while the left tree lists every **Record** (`Record 1`, ...) and child **Event** (`Event 1`, ...).
 4. Use **Active DB** to switch sessions or **Close DB** to disconnect.
 
@@ -65,10 +65,10 @@ dx+dbmanager.exe
 
 - **Overview View**: Select any Record or Event in the sidebar to view start/end times in both **UTC** and **IRIG**, duration, channel counts, and partition tables. Click **View Graph Schema** to inspect `graph_json` and `tables_json` descriptors in raw and tree views.
 - **Plot View & 10M+ Point Envelope Plotting**:
-  1. Switch to **Plot**, choose a **Source** and **Stream**, and click **Plot Stream**. *(Uses two-pass memory-bounded `32,768`-bin min/max envelope decimation so even 10,000,000+ sample waveforms pan and zoom smoothly.)*
-  2. Left-click drag to pan; right-click drag or mouse wheel to zoom.
-  3. Toggle **Show Events** to overlay vertical event markers (`E1>`, `<E1`).
-  4. Drag the shaded **Region of Interest (ROI)** boundary handles *(or type exact start/end timestamps)* for targeted exports or event creation.
+    1. Switch to **Plot**, choose a **Source** and **Stream**, and click **Plot Stream**. *(Uses two-pass memory-bounded `32,768`-bin min/max envelope decimation so even 10,000,000+ sample waveforms pan and zoom smoothly.)*
+    2. Left-click drag to pan; right-click drag or mouse wheel to zoom.
+    3. Toggle **Show Events** to overlay vertical event markers (`E1>`, `<E1`).
+    4. Drag the shaded **Region of Interest (ROI)** boundary handles *(or type exact start/end timestamps)* for targeted exports or event creation.
 
 ### 3. Creating, Editing & Deleting Events (`APEX_DATAPOINT`)
 
@@ -81,15 +81,15 @@ dx+dbmanager.exe
 Click **Export CSV** on the ribbon:
 
 1. Select the **Target Record**, channels, and **Range Mode**:
-   - **Full Record**, **Event Range** *(exact selected event ns bounds)*, **Time Range (ROI)**, or **Custom Time Range**.
+    - **Full Record**, **Event Range** *(exact selected event ns bounds)*, **Time Range (ROI)**, or **Custom Time Range**.
 2. Choose the **Time Format** *(column 1 header)*:
-   - **IRIG *(Default)***: `YYYY:DDD:HH:MM:SS.fffffffff` (`timestamp_irig`)
-   - **IRIG (Day of Year)**: `DDD:HH:MM:SS.fffffffff` (`timestamp_irig`)
-   - **ISO 8601 (UTC)**: `YYYY-MM-DD HH:MM:SS.fffffffff` (`timestamp_utc`)
-   - **Unix Epoch (ns)**: Raw integer nanoseconds (`timestamp_ns`)
+    - **IRIG *(Default)***: `YYYY:DDD:HH:MM:SS.fffffffff` (`timestamp_irig`)
+    - **IRIG (Day of Year)**: `DDD:HH:MM:SS.fffffffff` (`timestamp_irig`)
+    - **ISO 8601 (UTC)**: `YYYY-MM-DD HH:MM:SS.fffffffff` (`timestamp_utc`)
+    - **Unix Epoch (ns)**: Raw integer nanoseconds (`timestamp_ns`)
 3. Choose the **Export Mode**:
-   - **Full Rate**: The highest-rate channel (smallest positive `delta`) drives the timeline; lower-rate channels remain synchronized via sample-and-hold carry-forward *(outputting `0` before a delayed channel's first sample)*.
-   - **Downsampled**: Specify a bin **Duration (s)** (e.g., `0.1` for 100 ms) and statistic (**`Average`**, **`Min`**, **`Max`**, **`Peak-to-Peak`**, **`RMS`**) to produce monotonically increasing binned rows with `"Source.Stream"` column headers.
+    - **Full Rate**: The highest-rate channel (smallest positive `delta`) drives the timeline; lower-rate channels remain synchronized via sample-and-hold carry-forward *(outputting `0` before a delayed channel's first sample)*.
+    - **Downsampled**: Specify a bin **Duration (s)** (e.g., `0.1` for 100 ms) and statistic (**`Average`**, **`Min`**, **`Max`**, **`Peak-to-Peak`**, **`RMS`**) to produce monotonically increasing binned rows with `"Source.Stream"` column headers.
 4. Select an output `.csv` destination and click **Export**.
 
 ### 5. Exporting & Importing Binary Files (`.datx`, `.rwx`, `.dxdb`)
@@ -108,6 +108,6 @@ Click **Database Tools** on the ribbon to perform database engineering operation
 - **Reduce Data to Event Ranges**: Permanently prune raw sample data falling outside defined event intervals to reclaim storage *(prompts for confirmation)*.
 - **Delete Record + Related Data**: Cascade-delete a record, its events, and its data partitions *(prompts for confirmation)*.
 - **Merge Records**:
-  - **Same-Database Merge**: Consolidate all overlapping records within a `[start, end]` window into one unified record.
-  - **Cross-Database Merge**: Combine records from multiple source databases into a single destination database.
+    - **Same-Database Merge**: Consolidate all overlapping records within a `[start, end]` window into one unified record.
+    - **Cross-Database Merge**: Combine records from multiple source databases into a single destination database.
 - **SQL Query Console**: Switch to the **Query** view on the ribbon to run ad-hoc diagnostic SQL queries and inspect tabular results.
