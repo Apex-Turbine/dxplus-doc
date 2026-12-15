@@ -96,10 +96,10 @@ Pacific Instruments 6000/6700 series DAQ systems.
 * **Connection Settings** — IP Address and Port of the system (default port `4086`), and **Connect**.
 * **Cards / Modules** and **Channels** tables — the cards in the system and their channels.
 * **System Settings:**
-  * **Series** — the system series (6000/6700).
-  * **System ID** — read from the system.
-  * **Master Rate** — the system sample rate: `1000`, `5000`, `10000`, `50000`, or `100000`.
-  * **Sync Mode** — **None** or **IRIG**.
+    * **Series** — the system series (6000/6700).
+    * **System ID** — read from the system.
+    * **Master Rate** — the system sample rate: `1000`, `5000`, `10000`, `50000`, or `100000`.
+    * **Sync Mode** — **None** or **IRIG**.
 * **Pull Setup** / **Apply** — read the configuration from the system, or write the dialog settings to it.
 
 ## HGL Dynamics
@@ -109,9 +109,9 @@ HGL Dynamics DAQ systems.
 * **Connection Settings** — IP Address and command Port of the controller (default port `14002`), and **Connect**. Select **Single module** when the system has only one module. **Power Cycle** restarts the hardware.
 * **Modules** and **Channels** tables — the modules in the system and their channels.
 * **System Settings:**
-  * **Series** and **System ID** — read from the system.
-  * **Sample Rate (all)** — the sample rate for every channel: `5000`, `10000`, `25000`, `50000`, `100000`, `128000`, `200000`, or `256000`.
-  * **Sync Mode**, **Data Format**, and **Extended Data**.
+    * **Series** and **System ID** — read from the system.
+    * **Sample Rate (all)** — the sample rate for every channel: `5000`, `10000`, `25000`, `50000`, `100000`, `128000`, `200000`, or `256000`.
+    * **Sync Mode**, **Data Format**, and **Extended Data**.
 * **Pull Setup** / **Apply** — read the configuration from the system, or write the dialog settings to it.
 
 ## Datatel

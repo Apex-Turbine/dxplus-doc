@@ -27,11 +27,11 @@
 1. Launch **Start → APEX DX+ → DX+ Data Viewer**.
 2. Click **File → Connect** and choose the reader adapter matching your file or database.
 3. In the **Open Data Store** dialog:
-   - Enter the file path or database connection **URI**, or click **`...`** to browse local storage.
-   - For PostgreSQL connections, enter host, port (`5432`), username, password, and database name.
+    - Enter the file path or database connection **URI**, or click **`...`** to browse local storage.
+    - For PostgreSQL connections, enter host, port (`5432`), username, password, and database name.
 4. For databases, configure optional **Data Store Options**:
-   - **Load Events**: Loads discrete recorded event intervals (`APEX_DATAPOINT`) and metadata into the Viewer tree and Event Filter dialog (`PhoenixQueryDialog`).
-   - **Query Data Store**: Restricts initial loading to a specific **Start** and **End** timestamp range (stored internally in nanosecond Unix epoch UTC).
+    - **Load Events**: Loads discrete recorded event intervals (`APEX_DATAPOINT`) and metadata into the Viewer tree and Event Filter dialog (`PhoenixQueryDialog`).
+    - **Query Data Store**: Restricts initial loading to a specific **Start** and **End** timestamp range (stored internally in nanosecond Unix epoch UTC).
 5. Click **Open**. Loaded records, events, sources, and streams populate the left **Signal Tree**.
 6. Repeat **File → Connect** to overlay channels from multiple files or databases on the same page.
 

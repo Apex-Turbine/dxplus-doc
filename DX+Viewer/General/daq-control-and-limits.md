@@ -26,8 +26,8 @@ A state badge displays the current acquisition engine lifecycle:
 - **Event number / event flag**: Displays the active event index and its flag (**S**, **A**, **D**, or **T**).
 - **Metadata**: Opens the **Metadata** dialog to describe the recording — **Classification**, **Installation**, **Cell**, **Operator**, **Date**, **Test ID**, **Build**, **Article**, **Stand**, and **Test Info** — plus any **Extra Metadata** key/value pairs. The metadata is stored with the recording.
 
-  ![Metadata dialog](images/metadata.png)
-  *Metadata dialog*
+    ![Metadata dialog](images/metadata.png)
+    *Metadata dialog*
 
 - **Current Notes**: Opens a **Notes** dialog where you can type operator notes for the recording.
 - **Timestamp Display**: Right-click the live acquisition clock and choose **Edit display format** to change how the date and time are shown. Enter a format pattern — the default is `yyyy-MMM-dd hh:mm:ss`.

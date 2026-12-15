@@ -39,17 +39,17 @@ With the **Analog** trigger type, Tachometer mode shows the same **EU Calibratio
 ### Conversion
 
 * **Trigger Type** — how pulses are detected.
-  * **Analog** *(default)* — pulses are detected by threshold crossing on an analog input. Exposes the additional trigger fields below.
-  * **Digital** — pulses are read from a digital input line. Only **PPR** is required.
+    * **Analog** *(default)* — pulses are detected by threshold crossing on an analog input. Exposes the additional trigger fields below.
+    * **Digital** — pulses are read from a digital input line. Only **PPR** is required.
 * **PPR** — Pulses Per Revolution of the tachometer. Default: `1.00`.
 
 When **Trigger Type** is **Analog**, an **Analog Trigger Settings** group is shown:
 
 * **Trigger Min Level** / **Trigger Max Level** — the signal levels, in V, that define the trigger range. The switching level is the midpoint of this range.
 * **Advanced Settings:**
-  * **Trigger Hysteresis** — a dead band around the switching level, as a percentage of the trigger range, that improves noise rejection. Default: `2.5 %`.
-  * **Trigger Inverted** — toggle to invert the trigger polarity.
-  * **Debounce Reference** / **Debounce Value** — how extra crossings shortly after a pulse are rejected, for example by maximum RPM together with the PPR.
+    * **Trigger Hysteresis** — a dead band around the switching level, as a percentage of the trigger range, that improves noise rejection. Default: `2.5 %`.
+    * **Trigger Inverted** — toggle to invert the trigger polarity.
+    * **Debounce Reference** / **Debounce Value** — how extra crossings shortly after a pulse are rejected, for example by maximum RPM together with the PPR.
 
 > [!NOTE]
 > Tachometer mode has no **Scaling** section; the output is the RPM value.
@@ -75,16 +75,16 @@ Enable the **EU Calibration** group to apply a polynomial calibration to the raw
 ### Conversion
 
 * **Method** — conversion method.
-  * **Standard** — applies only scaling and offset transformations.
-  * **Integrate** — integrates the signal once (e.g. acceleration to velocity).
-  * **Integrate (x2)** — integrates the signal twice (e.g. acceleration to displacement).
-  * **Differentiate** — differentiates the signal.
+    * **Standard** — applies only scaling and offset transformations.
+    * **Integrate** — integrates the signal once (e.g. acceleration to velocity).
+    * **Integrate (x2)** — integrates the signal twice (e.g. acceleration to displacement).
+    * **Differentiate** — differentiates the signal.
 * **Coupling**
-  * **AC** *(default)* — uses filter-based integration, which removes the DC component.
-  * **DC** — uses numerical integrators and preserves the DC component. When DC is selected, the **1st Integral Initial** (and, for Integrate (x2), **2nd Integral Initial**) fields set the starting values of the integrals.
+    * **AC** *(default)* — uses filter-based integration, which removes the DC component.
+    * **DC** — uses numerical integrators and preserves the DC component. When DC is selected, the **1st Integral Initial** (and, for Integrate (x2), **2nd Integral Initial**) fields set the starting values of the integrals.
 * **Unit System** — the system of units for the output.
-  * **SI System** *(default)*
-  * **US Customary System**
+    * **SI System** *(default)*
+    * **US Customary System**
 * **Unit** — the specific output unit, filtered by the selected Unit System and the input's domain.
 
 ### Scaling

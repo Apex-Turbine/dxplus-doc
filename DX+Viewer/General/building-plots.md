@@ -14,11 +14,11 @@ Once streams appear in the left **Signal Tree** — live streams in **DX+ Remote
 
 1. Choose a layout under **Plots → Page Layouts → Grid** (for example, `2 x 3` or `3 x 3`).
 2. Drag time-domain or frequency-domain channels from the **Signal Tree** into a plot space.
-   - To fill several plot spaces at once, click a plot space and press `Ctrl+A` to select them all, select several signals in the Signal Tree, and drag them onto the canvas. DX+ asks how to place them: **1 Trace Per** (one plot per signal) or **Overlay** (all signals on one plot). Plots that don't fit on the page are placed on new pages.
+    - To fill several plot spaces at once, click a plot space and press `Ctrl+A` to select them all, select several signals in the Signal Tree, and drag them onto the canvas. DX+ asks how to place them: **1 Trace Per** (one plot per signal) or **Overlay** (all signals on one plot). Plots that don't fit on the page are placed on new pages.
 3. In the **Plot Selector** dialog, choose a plot type from the list on the left:
-   - **Sources** lists where the signal can come from — for example the device itself or a processor output such as `Frequency Sweep Simulator 1 → Filtering`. If a plot type doesn't suit the signal, no sources are listed.
-   - **Data** sets the axes (for example **Y**, **X**, and **X Ref**). Some plot types show extra options below it.
-   - Click **OK** to create the plot.
+    - **Sources** lists where the signal can come from — for example the device itself or a processor output such as `Frequency Sweep Simulator 1 → Filtering`. If a plot type doesn't suit the signal, no sources are listed.
+    - **Data** sets the axes (for example **Y**, **X**, and **X Ref**). Some plot types show extra options below it.
+    - Click **OK** to create the plot.
 
 | Incoming Stream Type | Available Plot Types |
 | :--- | :--- |

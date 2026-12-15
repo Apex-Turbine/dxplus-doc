@@ -15,14 +15,14 @@ In **DX+ Offline Analysis**, most post-test work begins with **Manage Data**: ad
 
 1. Click **Manage Data** in the **Database** ribbon group, choose the **Database Reader** (**DXDBReader** for `.dxdb` / `.dxdb.index` files or **PostgreSQL Database Reader**), and click **Add Database**.
 
-   ![Manage Data dialog](images/manage-data.png)
-   *Manage Data — choose a Database Reader, add a database, and review available connections*
+    ![Manage Data dialog](images/manage-data.png)
+    *Manage Data — choose a Database Reader, add a database, and review available connections*
 
 2. Drag **Streams** from the **Inputs** tab onto the Designer canvas.
 3. In the **Streams** configuration panel:
-   - Choose a database connection.
-   - Select the desired **Domain** (`time`, `frequency`, etc.), **Units** (`volts`, `g`, `psi`, etc.), **Data Type** (`number`, etc.), and **Container** (`vector`, `point3d`, etc.).
-   - Check or type the stream names your downstream DSP pipeline expects. Duplicate logical names across multi-source records are automatically deduplicated.
+    - Choose a database connection.
+    - Select the desired **Domain** (`time`, `frequency`, etc.), **Units** (`volts`, `g`, `psi`, etc.), **Data Type** (`number`, etc.), and **Container** (`vector`, `point3d`, etc.).
+    - Check or type the stream names your downstream DSP pipeline expects. Duplicate logical names across multi-source records are automatically deduplicated.
 4. Click **Output Streams** to inspect or toggle exported channels cleanly; the element badge reflects the active stream count.
 
 ![Disabling Channels Inside a Node](images/disable-channels.png)

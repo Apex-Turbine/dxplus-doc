@@ -13,9 +13,9 @@ Each widget contains:
 * **Device name** — the display name assigned when the device was added (e.g. `Virtual Device 1`, `Frequency Sweep Simulator 1`, `Scanivalve 1`). The name is editable directly in the widget — click the textbox and type a new name to rename the device.
 * **Info button** *(left, ⓘ)* — opens an information popup with details about the device and its current settings.
 * **Settings button** *(right, ⚙)* — reopens the device's setup dialog (or device settings dialog), letting you change configuration after the device was added. On a Mecalc or Scanivalve device the button opens a menu instead:
-  * **Device Setup** — the full device setup dialog.
-  * **Device Settings** — the device's connection settings.
-  * **Health Stats** *(Mecalc only)* — opens the **Health & Stat Channels** dialog, where you choose which health and status channel types are sent to **Store**, **Transmit**, and **Viewer**.
+    * **Device Setup** — the full device setup dialog.
+    * **Device Settings** — the device's connection settings.
+    * **Health Stats** *(Mecalc only)* — opens the **Health & Stat Channels** dialog, where you choose which health and status channel types are sent to **Store**, **Transmit**, and **Viewer**.
 
 ## Interactions
 

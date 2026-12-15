@@ -17,13 +17,13 @@ The **Elements** group holds the elements you drag onto the canvas, split across
 
 - **Inputs**: Stream receivers — **APEX-DS** and **Receive** (DX+Net). See [Inputs & Stream Receivers](inputs-and-streams.md).
 
-  ![Inputs elements](images/dxplus-inputs.png)
-  *Inputs tab*
+    ![Inputs elements](images/dxplus-inputs.png)
+    *Inputs tab*
 
 - **Process**: DSP components — **EU Scalar**, **Time Aligner**, **WSB Strain**, **FIR**, **IIR**, **Signal Math**, **Statistics**, **Adv. DSP**, **FFT**, **Octave Band**, **Relative Phase**, **Order FFT**, **Rev Resample**, **Tach**, **Freq Limits**, and **Triggers**. See the [Signal Processors Reference](processors.md).
 
-  ![Process elements](images/dxplus-processors-dock.png)
-  *Process tab*
+    ![Process elements](images/dxplus-processors-dock.png)
+    *Process tab*
 
 ### 2. Tools
 

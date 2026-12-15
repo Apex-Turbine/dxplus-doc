@@ -38,13 +38,13 @@ Add the **VTI DSA Device** element and connect to the chassis:
 
 - **Allow Invalid Calibration**: Must be checked to acquire from cards without an active valid calibration certificate (for example, certain 4380 configurations). When unchecked, invalid calibration aborts setup with an error.
 - **FIFO Mode**:
-  - **Stop** *(default)*: Halts acquisition if the hardware FIFO overflows.
-  - **Overwrite**: Overwrites unread FIFO samples to avoid stopping acquisition (can drop samples under heavy load).
-  - **Wait**: Pauses FIFO writes until the host drains buffered samples (zero sample loss, but host memory grows if consumers lag).
+    - **Stop** *(default)*: Halts acquisition if the hardware FIFO overflows.
+    - **Overwrite**: Overwrites unread FIFO samples to avoid stopping acquisition (can drop samples under heavy load).
+    - **Wait**: Pauses FIFO writes until the host drains buffered samples (zero sample loss, but host memory grows if consumers lag).
 - **Channel List Dropdown**: Adjust per-channel settings or click **Apply All**:
-  - **Function**: Choose **IEPE** (exposes **Excitation Current**) or **Strain** (exposes gage resistance, gage factor, excitation, and bridge settings).
-  - **Sample Rate**: Applied uniformly across all channels on a given card.
-  - **Coupling**, **Mode**, and **Range**: Configured per channel according to card capabilities.
+    - **Function**: Choose **IEPE** (exposes **Excitation Current**) or **Strain** (exposes gage resistance, gage factor, excitation, and bridge settings).
+    - **Sample Rate**: Applied uniformly across all channels on a given card.
+    - **Coupling**, **Mode**, and **Range**: Configured per channel according to card capabilities.
 
 ### Output: Viewer Element
 
@@ -102,6 +102,7 @@ Add the **VTI DSA Device** element and connect to the chassis:
 
 > [!NOTE]
 > Available plot options depend on the dragged stream's data domain:
+>
 > - **FFT / Frequency streams**: Magnitude, Envelope, Mag+Env, Campbell, Zmod, Bar, Scope, Tracking, Bode, Table
 > - **Time-domain streams**: Scope, History, Strip, Scatter, Graphic (`Gauge`, `Text`, `Thermometer`, `LED`, `Bar`), Table
 

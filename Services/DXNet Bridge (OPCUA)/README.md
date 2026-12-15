@@ -31,8 +31,8 @@ flowchart LR
 
 1. **Read Mode (`OPC UA -> DX+`)**: Subscribes to selected OPC UA variable nodes using Monitored Items and broadcasts them as Phoenix binary telemetry streams over **DXPNet** (`tcp://127.0.0.1:27126` default, announced via mDNS `_dxnet._tcp.local`) for consumption by [DX+ Online Analysis](../../DX+OnlineAnalysis/README.md) or [DX+ Remote Viewer](../../DX+Viewer/DX+RemoteViewer/README.md).
 2. **Write Mode (`DX+ -> OPC UA`)**: Subscribes to live **DX+Net** streams (including unrolling hierarchical `DATA_MESSAGES` containers such as `Statistics` `Max`/`Min`/`RMS`) and publishes them either:
-   - Directly into writable nodes on external OPC UA servers (**`write` mode**), or
-   - Into the built-in **Embedded Read-Only Mirror Server** (**`mirror` mode**, default `opc.tcp://0.0.0.0:4850/opcua/bridge/mirror/` under `Objects/BridgeMirror`) so external SCADA/DCS historians can subscribe without exposing writable tags on plant controllers.
+    - Directly into writable nodes on external OPC UA servers (**`write` mode**), or
+    - Into the built-in **Embedded Read-Only Mirror Server** (**`mirror` mode**, default `opc.tcp://0.0.0.0:4850/opcua/bridge/mirror/` under `Objects/BridgeMirror`) so external SCADA/DCS historians can subscribe without exposing writable tags on plant controllers.
 
 ---
 
@@ -80,9 +80,9 @@ In the top-left **OPC UA Connections** panel (shared across both modes), click *
 
 1. Enter **Host / IP** and **Port** (`4840`), or a full **`opc.tcp://...`** endpoint URL, and click **Find Servers** to verify advertised endpoints.
 2. Select the **Authentication / Security** mode:
-   - **Anonymous**
-   - **Username / Password**
-   - **Certificate (`Basic256Sha256`)** *(provide paths to your X.509 client certificate `.der`/`.pem` and private key)*.
+    - **Anonymous**
+    - **Username / Password**
+    - **Certificate (`Basic256Sha256`)** *(provide paths to your X.509 client certificate `.der`/`.pem` and private key)*.
 3. Use **Save Config / Load Config** in the top header anytime to export or reload your complete `.json` bridge state (connections, subscriptions, and mappings). Click **Logs** to inspect timestamped diagnostics and warning/error counts.
 
 ### 2. Read Mode (`OPC UA -> DX+`)
@@ -97,13 +97,13 @@ In the top-left **OPC UA Connections** panel (shared across both modes), click *
 1. Toggle the header switch to **Write (DX+ -> OPC UA)**.
 2. In **DXNet Receive Settings**, click **Discover** *(or enter `Host:Port` manually, e.g., `127.0.0.1:27026` for `DX+Daq` or `127.0.0.1:27126`, and click **+ Add**)*.
 3. **Choose Target Mode**:
-   - **External Server Write (`write`)**: Double-click any writable node in **Writable OPC UA Channels** (or select and click **Map Selected...**).
-   - **Embedded Read-Only Mirror (`mirror`)**: Click **Mirror Server...** to set bind host (`0.0.0.0` / `127.0.0.1`), port (`4850`), namespace URI, and optional Username/Password auth; then click **Add Mirror Mapping...** to expose streams read-only under `Objects/BridgeMirror` (e.g., `ns=2;s=BridgeMirror.Speed`).
+    - **External Server Write (`write`)**: Double-click any writable node in **Writable OPC UA Channels** (or select and click **Map Selected...**).
+    - **Embedded Read-Only Mirror (`mirror`)**: Click **Mirror Server...** to set bind host (`0.0.0.0` / `127.0.0.1`), port (`4850`), namespace URI, and optional Username/Password auth; then click **Add Mirror Mapping...** to expose streams read-only under `Objects/BridgeMirror` (e.g., `ns=2;s=BridgeMirror.Speed`).
 4. Configure **Channel Mapping & Transformation**:
-   - Select **DXNet Connection**, **Source Logical Name**, and **Stream Logical Name** *(including child fields of `DATA_MESSAGES` containers)*.
-   - Pick **Vector / Array Reduction**: `Pass-Through`, `Max`, `Min`, `Average`, `RMS`, `Peak-to-Peak`, `Std Dev`, `Median`, `Sum`, `First [0]`, `Last [-1]`, or `Element at Index [i]`.
-   - Pick **Value Transformation**: **Direct Value**, **Linear Scale / Clamp** (`y = m*x + b` + min/max bounds), or **Boolean Condition** (`Value > X && Value < Y` / `||` with hysteresis & `!` invert).
-   - Set **Max Write Rate (Hz)** with trailing-edge flush and optional **Write on value change only**.
+    - Select **DXNet Connection**, **Source Logical Name**, and **Stream Logical Name** *(including child fields of `DATA_MESSAGES` containers)*.
+    - Pick **Vector / Array Reduction**: `Pass-Through`, `Max`, `Min`, `Average`, `RMS`, `Peak-to-Peak`, `Std Dev`, `Median`, `Sum`, `First [0]`, `Last [-1]`, or `Element at Index [i]`.
+    - Pick **Value Transformation**: **Direct Value**, **Linear Scale / Clamp** (`y = m*x + b` + min/max bounds), or **Boolean Condition** (`Value > X && Value < Y` / `||` with hysteresis & `!` invert).
+    - Set **Max Write Rate (Hz)** with trailing-edge flush and optional **Write on value change only**.
 5. Click **Save Mapping**, then click **Start Inbound Bridge**.
 
 ---

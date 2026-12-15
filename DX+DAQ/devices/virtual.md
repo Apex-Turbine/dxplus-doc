@@ -15,9 +15,9 @@ These fields appear both when first adding the device and when editing it later.
 
 * **Device Name** — display name for this device in the design. Defaults to `Virtual Device`, auto-incremented (`Virtual Device 1`, `Virtual Device 2`, …) when other Virtual Devices already exist.
 * **Stream Count** — number of output streams the device should produce.
-  * Default: `16`
-  * Minimum: `1`
-  * Maximum: `4096`
+    * Default: `16`
+    * Minimum: `1`
+    * Maximum: `4096`
 
 > [!NOTE]
 > Virtual Device is the only device type that allows the [Raw Units](../processors/raw-units.md) processor to override the streams' engineering units. This makes it well-suited to mocking up real sensors during design — set the channel count, assign realistic raw units, and the rest of the processing pipeline behaves as it would against the real device.
@@ -35,9 +35,9 @@ When clicked:
 1. The **Add Device** dialog opens with the title *Convert Device to...*.
 2. Select the target device type and configure it as you would when adding a new device.
 3. On accept, DX+ converts the virtual source into the chosen device type and preserves the existing stream layout:
-   * Logical names of the existing streams are preserved.
-   * Existing stream names are kept (no reconnection is performed if streams are already named).
-   * The new device's settings dialog is opened automatically so you can finish any hardware-specific setup (IP address, sample rates, etc.).
+    * Logical names of the existing streams are preserved.
+    * Existing stream names are kept (no reconnection is performed if streams are already named).
+    * The new device's settings dialog is opened automatically so you can finish any hardware-specific setup (IP address, sample rates, etc.).
 4. The Virtual Device is removed from the device list and replaced with the new device. Downstream processors and outputs remain wired to the converted streams.
 
 > [!NOTE]

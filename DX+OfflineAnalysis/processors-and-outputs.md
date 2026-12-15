@@ -13,8 +13,8 @@ All `ANY`-domain processors documented in the [DX+ Online Analysis Processors Re
 
 - **Linear & Rotating Pipelines (`FFT`, `Order FFT`, `FIR`, `IIR`, `Order Filter`, `Octave Band`, `Statistics`, `Adv. DSP`, `EU Scalar`, `WSB Strain`, `Tach`, `Triggers`)**: Inherit database units, range limits, and the source each channel came from automatically through downstream stages, including grouped outputs (`Statistics`, `Octave Band`).
 - **Multi-Input & Reference Processors (`Signal Math`, `FFT` Trigger Reference, `Rev Resample`, `Relative Phase`)**:
-  - When upstream records contain multiple database sources (`RAW`, `Scaled`), each resolved channel choice or reference selection from **`Select Sources`** is processed separately and labelled by where it came from (e.g., `C1: RAW, C6: Scaled -> Math FFT`).
-  - Trigger references on `FFT`, `Rev Resample`, and `Relative Phase` automatically read the trigger streams they need, without adding the trigger timestamps as plots of their own.
+    - When upstream records contain multiple database sources (`RAW`, `Scaled`), each resolved channel choice or reference selection from **`Select Sources`** is processed separately and labelled by where it came from (e.g., `C1: RAW, C6: Scaled -> Math FFT`).
+    - Trigger references on `FFT`, `Rev Resample`, and `Relative Phase` automatically read the trigger streams they need, without adding the trigger timestamps as plots of their own.
 - **Modal & Solution Analysis (`Mode Fit`, `Static Fit`, `Freq Limits`)**: Evaluate FEA limits files post-test across entire records or clamped event intervals.
 
 ---

@@ -9,8 +9,8 @@
 1. Open **Start → APEX DX+ → DX+ Remote Viewer**.
 2. Click **File → Connect** and select the stream adapter (such as **`DX+Net Receiver`**).
 3. Choose either **Auto-Discovery** or **Manual Connection**:
-   - **Auto-Discovery (`Discover`)**: Click **Discover** to scan your LAN via mDNS (`_dxnet._tcp.local`). Select a discovered transmitter row showing **Service Name**, **Host Name**, **IP Address**, and **Port**. Under **Connect using**, select **Host Name** *(default)* or **IP Address**.
-   - **Manual Endpoint**: Enter the transmitting host's **URI / IP Address** and control **Port** directly.
+    - **Auto-Discovery (`Discover`)**: Click **Discover** to scan your LAN via mDNS (`_dxnet._tcp.local`). Select a discovered transmitter row showing **Service Name**, **Host Name**, **IP Address**, and **Port**. Under **Connect using**, select **Host Name** *(default)* or **IP Address**.
+    - **Manual Endpoint**: Enter the transmitting host's **URI / IP Address** and control **Port** directly.
 4. Click **Connect**. If event/channel filtering is enabled on the endpoint, select the channels/events to display in the **Query Filter** dialog.
 5. Repeat **File → Connect** to monitor multiple transmitters simultaneously, or use **File → Recent Stores** and **File → Close** to manage active sessions.
 
