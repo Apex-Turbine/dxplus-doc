@@ -70,7 +70,7 @@ flowchart LR
 
 | Module | Description | Documentation |
 | :--- | :--- | :--- |
-| **Getting Started** | Platform overview, system requirements, installer, **ApexLM** licensing, quick starts, and file/DB formats. | [Getting Started](introduction/README.md) |
+| **Overview & Installation** | Platform overview, system requirements, installer, **ApexLM** licensing, and file/DB formats. | [Overview & Installation](introduction/README.md) |
 | **DX+ DAQ** | Table-driven hardware setup (`.dxt`), integrated devices, receivers, per-stream DSP, DXDB recording, and network transmit. | [DX+ DAQ Guide](DX+DAQ/README.md) |
 | **DX+ Online Analysis** | Visual node-graph pipeline designer (`.dpd`), real-time streaming DSP, triggers, solution fits, models, and live outputs. | [DX+ Online Analysis Guide](DX+OnlineAnalysis/README.md) |
 | **DX+ Offline Analysis** | Post-test database querying, multi-source/reference disambiguation, DSP pipelines, and headless CLI execution. | [DX+ Offline Analysis Guide](DX+OfflineAnalysis/README.md) |

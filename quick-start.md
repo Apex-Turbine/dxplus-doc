@@ -62,7 +62,6 @@ Shortcuts are in the **Start menu** under **APEX DX+** and **APEX LM**. To add o
     - **DXDB / PostgreSQL Store** for `.dxdb` persistent recording ([DXDB Store](DX+DAQ/outputs/sqlite.md)).
     - **DXNet Transmit** (`27026` / DXNet protocol) for live network streaming ([Transmit Output](DX+DAQ/outputs/transmit.md)).
 5. Click **Submit** on the ribbon to start streaming and **Record** when ready to capture test data.
-    - Hardware-specific walkthroughs: [Datatel Quick Start](introduction/quick-start-datatel.md) · [VTI Quick Start](introduction/quick-start-vti.md).
 
 ---
 
