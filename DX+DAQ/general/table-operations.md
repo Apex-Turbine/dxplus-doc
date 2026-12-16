@@ -1,6 +1,6 @@
 # Table Operations
 
-The **Configuration** table is the central view of DX+ DAQ. Each row is a single stream and each column either describes that stream's identity (device, channel, logical name, classification) or shows the processing and outputs applied to it (Range Limits, Raw Units, Filtering, Conversion, Spectral, Statistics, Store, Transmit). This page covers how to work with the table itself; for processor settings see the [Processors](../processors/README.md) section.
+The **Configuration** table is the central view of DX+ DAQ. Each row is a single stream and each column either describes that stream's identity (device, channel, logical name, classification) or shows the limits and processing applied to it (Range Limits, Raw Units, Filtering, Conversion, Statistics, Spectral). This page covers how to work with the table itself; for processor settings see the [Processors](../processors/README.md) section.
 
 ![Configuration table](../images/daq-table-operations.png)
 *Configuration table*
@@ -9,11 +9,11 @@ The **Configuration** table is the central view of DX+ DAQ. Each row is a single
 
 The toolbar above the table lets you scope and filter the visible rows:
 
-* **Source filter** *(left dropdown, defaults to "All")* — limits the table to streams from a single device, or shows all devices at once.
-* **Filter** *(textbox)* — narrows the table to rows whose values match the entered text.
-* **Enabled Only** *(toggle)* — hides disabled (unchecked) streams so only enabled streams are listed. While it's on, the stream count shows only the enabled streams.
+* **Filter column** *(left dropdown, defaults to "All")* — chooses which column the **Filter** text is matched against. **All** searches every column. To show the streams from one device, choose **Device** and type the device name.
+* **Filter** *(textbox)* — narrows the table to rows whose values contain the entered text. The table updates after a short pause.
+* **Enabled Only** *(toggle)* — hides disabled (unchecked) streams so only enabled streams are listed.
 * **Check selected / Uncheck selected** *(top right)* — enables or disables the selected streams.
-* **Stream count** *(right)* — total number of streams in the table, including both enabled and disabled streams (`32` in the screenshot above).
+* **Stream count** *(right)* — number of rows currently listed (`32` in the screenshot above). With no filter applied, this is every stream in the table, enabled or disabled. It drops to match when **Filter** or **Enabled Only** hides rows.
 
 Each row also has its own checkbox on the left. Unchecking a row disables that stream from being processed and forwarded to the outputs.
 
@@ -32,7 +32,7 @@ A dropdown that maps a physical channel on the device to this row's **Logical Na
 Two visual cues help track unfinished wiring:
 
 * **Unassigned device channels** are shown with a **darker (near-black) background**, signaling that the row's logical slot is not currently driven by any physical channel.
-* **Unused logical names** are marked with a leading **`*`**, signaling that the logical name exists but no physical channel is currently mapped to it.
+* **Unused device channels** are marked with a trailing **`*`** in the Device Channel dropdown (e.g. `C1 *`), signaling that the physical channel is not currently mapped to any row.
 
 ### Logical Name
 
@@ -87,9 +87,9 @@ See the [Processors](../processors/README.md) section for the details of each pr
 * [Spectral](../processors/spectral.md)
 * [Statistics](../processors/statistics.md)
 
-### Store, Transmit
-
-These columns show whether each stream is recorded by the [Store](../outputs/sqlite.md) output and published by the [Transmit](../outputs/transmit.md) output.
-
 > [!NOTE]
-> The checkbox in a processor or output column header turns that column on or off for the streams in the table.
+> The checkbox in the Filtering, Conversion, Statistics, or Spectral column header turns that processor on or off for the streams in the table.
+
+## Outputs
+
+Recording and publishing are not set in the table. Choose which streams are recorded or published on the [Store](../outputs/sqlite.md) and [Transmit](../outputs/transmit.md) tabs of the [Outputs](../outputs/README.md) pane.
